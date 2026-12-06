@@ -23,6 +23,7 @@ export default ({ mode }: { mode: string }) => {
       devtools(),
       nitro({
         preset: "bun",
+        plugins: ["./src/server/logger-plugin.ts"],
         routeRules: {
           "/api/**": { proxy: `${env.API_URL}/**` },
         },

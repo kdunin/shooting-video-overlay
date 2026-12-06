@@ -1,3 +1,4 @@
+import "@kdunin/logger/register";
 import { Elysia, t } from "elysia";
 import { openapi } from "@elysiajs/openapi";
 import { config } from "./config";
@@ -27,4 +28,4 @@ const app = new Elysia()
 
 export type App = typeof app;
 
-console.log(`🦊 Elysia is running at ${app.server?.hostname}:${app.server?.port}`);
+logger.log(`Elysia is running at ${app.server?.hostname}:${app.server?.port}`);
