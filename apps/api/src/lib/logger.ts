@@ -1,8 +1,10 @@
+import { logger } from "@kdunin/logger";
+
 export class Logger {
   log(message: string) {
-    console.log(`[${new Date().toISOString()}] ${message}`);
+    logger.info(message);
   }
   error(message: string) {
-    console.error(`[${new Date().toISOString()}] ❗ ${message}`);
+    logger.error(message);
   }
 }
